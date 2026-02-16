@@ -1,0 +1,132 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profilePic": "src/assets/ABE.jpg"
+      },
+      "img": "src/assets/sunset.jpg",
+      "caption": "Sunset vibes 🌅",
+      "likes": 245,
+      "comments": [
+        {
+          "user": "sasi_dev",
+          "comment": "Wow amazing view 🔥"
+        },
+        {
+          "user": "travel_girl",
+          "comment": "Love this 😍"
+        }
+      ],
+      "timestamp": "2026-02-14T11:00:00"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "sasi_dev",
+        "profilePic": "src/assets/ABH.jpg"
+      },
+      "img": "src/assets/gym.jpg",
+      "caption": "Late night coding 💻🔥",
+      "likes": 132,
+      "comments": [
+        {
+          "user": "john_doe",
+          "comment": "Respect bro 💪"
+        },
+        {
+          "user": "fitness_pro",
+          "comment": "Hard work pays off!"
+        }
+      ],
+      "timestamp": "2026-02-13T23:10:00"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "travel_girl",
+        "profilePic": "src/assets/ABV.jpg"
+      },
+      "img": "src/assets/nature.jpg",
+      "caption": "Beach day 🌊☀️",
+      "likes": 489,
+      "comments": [
+        {
+          "user": "foodie_world",
+          "comment": "Take me there 😭"
+        },
+        {
+          "user": "travel_girl",
+          "comment": "Love this 😍"
+        }
+      ],
+      "timestamp": "2026-02-13T23:10:00"
+    }
+  ],
+  "profile": {
+    "id": 101,
+    "username": "john_does",
+    "profilePic": "src/assets/nature.jpg"
+  },
+  "suggestions": [
+    {
+      "id": "103",
+      "username": "travel_girl",
+      "profilePic": "src/assets/ABV.jpg"
+    },
+    {
+      "id": "102",
+      "username": "sasi_dev",
+      "profilePic": "src/assets/ABH.jpg"
+    },
+    {
+      "id": "104",
+      "username": "travgirl",
+      "profilePic": "src/assets/ABV.jpg"
+    },
+    {
+      "id": "105",
+      "username": "sasi",
+      "profilePic": "src/assets/ABH.jpg"
+    },
+    {
+      "id": "101",
+      "username": "john_doe",
+      "profilePic": "src/assets/ABE.jpg"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profilePic": "src/assets/ABE.jpg"
+      },
+      "img": "/src/assets/st1.jpg"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "sasi_dev",
+        "profilePic": "src/assets/ABH.jpg"
+      },
+      "img": "/src/assets/st.jpg"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "travel_girl",
+        "profilePic": "src/assets/ABV.jpg"
+      },
+      "img": "/src/assets/s3.jpg"
+    }
+  ],
+  "followers": []
+}
